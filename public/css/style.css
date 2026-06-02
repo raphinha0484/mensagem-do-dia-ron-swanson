@@ -1,0 +1,17 @@
+.feature-icon {
+    width: 4rem;
+    height: 4rem;
+    border-radius: .75rem;
+}
+
+.italic-quote {
+    font-style: italic;
+    border-left: 3px solid #0d6efd;
+    padding-left: 10px;
+}
+
+.italic-quote-main {
+    font-style: italic;
+    border-left: 3px solid #ffc107; /* Amarelo/Warning do Bootstrap */
+    padding-left: 15px;
+}
